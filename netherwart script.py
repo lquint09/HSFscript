@@ -20,7 +20,7 @@ def movement_loop():
         keyboard_ctrl.press('d')
         start_time = time.time()
         while time.time() - start_time < HOLD_TIME and running:
-            time.sleep(0.1)
+            time.sleep(0.01)
         keyboard_ctrl.release('d')
 
         if not running: break
@@ -29,7 +29,7 @@ def movement_loop():
         keyboard_ctrl.press('a')
         start_time = time.time()
         while time.time() - start_time < HOLD_TIME and running:
-            time.sleep(0.1)
+            time.sleep(0.01)
         keyboard_ctrl.release('a')
     
     # Safety release
@@ -46,7 +46,7 @@ def farm_reset():
         start_time = time.time()
         # Wait for the RESET_TIME, checking every 0.1s if we should stop
         while time.time() - start_time < RESET_TIME and running:
-            time.sleep(0.1)
+            time.sleep(0.01)
         
         if not running: break
         
